@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="all.min.css">
+  <link rel="stylesheet" href="bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+ 
+  <link rel="stylesheet" href="github-b3c70377846b.css">
+  <link rel="stylesheet" href="global-bd844c3b8a17.css">
+  <link rel="stylesheet" href="keyboard-shortcuts-dialog.2de9c7d6456a311fce49.module.css">
+  <link rel="stylesheet" href="lazy-react-partial-appearance-settings.c82a4db79200850fb016.module.css">
+  <link rel="stylesheet" href="lazy-react-partial-keyboard-shortcuts-dialog.2de9c7d6456a311fce49.module.css">
+  <link rel="stylesheet" href="lazy-react-partial-repos-overview.58da9f81eac1c528e37e.module.css">
+  <link rel="stylesheet" href="light-6448649c7147.css">
+  <link rel="stylesheet" href="light_high_contrast-42fc7e3b06b7.css">
+  <link rel="stylesheet" href="notifications-subscriptions-menu.44a4ce5e60cfd5c27b1a.module.css">
+  <link rel="stylesheet" href="packages_code-view-shared_components_files-search_FileResultsList_tsx.b303102fd0b37fe5c59d.module.css">
+  <link rel="stylesheet" href="packages_copilot-chat_components_ChatInput_tsx-packages_global-agents-menu_GlobalAgentsMenu_t-f1d2b2.6fd193fe43535099188a.module.css">
+  <link rel="stylesheet" href="primer-f96b923db733.css">
+  <link rel="stylesheet" href="primer-primitives-dc7ca6859caf.css">
+  <link rel="stylesheet" href="primer-react.0c0051664a94f0e136ff.module.css">
+  <link rel="stylesheet" href="primer-react.0c0051664a94f0e136ff.module.css">
+  <link rel="stylesheet" href="repos-overview.58da9f81eac1c528e37e.module.css">
+  <link rel="stylesheet" href="repository-783aa9056ed4.css">
+  <link rel="stylesheet" href="dark_high_contrast-1b924088c83a.css">
+  <link rel="stylesheet" href="dark-d17b946fc2c5.css">
+  <link rel="stylesheet" href="copilot-coding-agent-status.18a276928d4b7c45824e.module.css">
+  <link rel="stylesheet" href="code-f427b7926b4d.css">
+  <link rel="stylesheet" href="appearance-settings.c82a4db79200850fb016.module.css">
+  <title>MEDIC CARE</title>
+<!-- داخل <head> -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .hero {
+      position: relative;
+      max-width: 1050px;
+      margin-left: 100px;
+      margin-left: 225px;
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .hero-content {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: #fff;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      max-width: 500px;
+      margin-left: 500px;
+    }
+
+    .hero-content h2 strong {
+      color: #000;
+      font-weight: 700;
+    }
+
+    .hero-content h2 span {
+      color: #adb5bd;
+    }
+
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    h2 {
+      text-align: center;
+  
+      font-size: 2rem;
+      color: #222;
+      position: relative;
+      top: 5%;
+      
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px 0;
+    }
+
+   
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 4px;
+      background: linear-gradient(to bottom, #3498db, #2980b9);
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -2px;
+      border-radius: 4px;
+    }
+
+    .container {
+      padding: 20px 40px;
+      position: relative;
+      width: 50%;
+    }
+
+ 
+    .right {
+      left: 25.5%;
+    }
+
+
+    .left {
+      left: -25.5%;
+    }
+
+    .content {
+      padding: 25px;
+      background-color: #fff;
+      position: relative;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .content:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .content h3 {
+      background: #3498db;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 6px;
+      display: inline-block;
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+    }
+
+    .date {
+      font-size: 13px;
+      color: #777;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .container .icon {
+      position: absolute;
+      top: 30px;
+      right: -30px;
+      background: #fff;
+      border: 3px solid #3498db;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 20px;
+      color: #3498db;
+      z-index: 2;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .right .icon {
+      left: -30px;
+      right: auto;
+    }
+
+    @media screen and (max-width: 768px) {
+      .timeline::after {
+        left: 31px;
+      }
+
+      .container {
+        width: 100%;
+        padding-left: 80px;
+        padding-right: 25px;
+      }
+
+      .container .icon {
+        left: 15px;
+        right: auto;
+      }
+
+      .right {
+        left: 0%;
+      }
+    }
+
+
+
+
+    
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* === Appointment Section === */
+    .appointment {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .appointment h2 {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    .appointment-form {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .appointment-form input,
+    .appointment-form textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .appointment-form textarea {
+      grid-column: span 2;
+      height: 100px;
+    }
+
+    .appointment button {
+      margin-top: 20px;
+      background: #007bff;
+      border: none;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    /* === Footer === */
+    footer {
+      background: #c6c3c3;
+      padding: 40px 20px;
+    }
+
+    .footer-container {
+      max-width: 1050px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+    }
+
+    .footer-container h4 {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    .footer-container p,
+    .footer-container a {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #333;
+      text-decoration: none;
+    }
+
+    .socials a {
+      margin-right: 10px;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #666;
+    }
+
+    
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    .carousel-container {
+      max-width: 800px;
+      margin: 80px auto;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    .carousel {
+      display: flex;
+      transition: transform 0.6s ease-in-out;
+    }
+
+    .card {
+      min-width: 70%;   /* أصغر شوية */
+      max-width: 70%;
+      margin: 0 auto;
+      background: #000;
+      color: #fff;
+      padding: 25px;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+      text-align: left;
+      transform: scale(0.9);
+      opacity: 0.6;
+      transition: all 0.4s ease;
+    }
+
+    .card.active {
+      transform: scale(1);
+      opacity: 1;
+    }
+
+    .card h3 {
+      margin: 0;
+      font-size: 18px;
+      color: #3498db;
+    }
+
+    .card p {
+      margin: 12px 0;
+      line-height: 1.6;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .profile img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      margin-right: 12px;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 40px;
+      color: #333;
+      cursor: pointer;
+      user-select: none;
+      transition: color 0.3s ease;
+      z-index: 10;
+    }
+
+    .arrow:hover {
+      color: #3498db;
+    }
+
+    .arrow.left {
+      left: -50px;  /* أبعدنا السهم */
+    }
+
+    .arrow.right {
+      right: -50px; /* أبعدنا السهم */
+    }
+
+
+
+
+  </style>
+
+</head>
+
+<!-- قبل </body> -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<body id="home" data-spy="scroll" data-target="#main-nav">
+
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top py-4" id="main-nav">
+
+
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><b>Home</b></a>
+
+
+
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="#">About</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link " aria-disabled="true">Timellne</a>
+          </li>
+
+          <li class="nav-item">
+            <h2 class="Medic_care" aria-disabled="true"><b>Medic Care</b></h2>
+            <p id="pp">Health Spaclalist</p>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link " aria-disabled="true">Tacteimontails</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link " aria-disabled="true">Booking</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link " aria-disabled="true">Contact</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container-fluid">
+    <div class="hero">
+      
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+      <br>
+
+
+
+
+      <img src="7b88e50f151840f18ed6d254fa7ec96d.jpg" alt="Doctor">
+
+    
+      <div class="hero-content">
+        <h2><strong>Better</strong> <span>lives</span></h2>
+        <p class="text-muted mt-2">
+          Medic Care is a Bootstrap 5 Template provided by TemplateMo website.
+          Credits go to FreePik and RawPixel for images used in this template.
+        </p>
+        <div class="d-flex align-items-center mt-3 gap-3">
+          <a href="#" class="btn btn-primary">LEARN MORE</a>
+          <span><i class="bi bi-telephone me-2"></i>010-020-0340</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+ 
+
+   <section class="about-section">
+    <div class="about-text">
+   
+  <h3 id="text2">Meet Dr. Carson</h3>
+  <p id="text3">Protect Yourself And Others By Wearing Masks And Washing Hands Frequently. Outdoor Is Safer Than Indoor For Gatherings Or Holding Events. People Who Get Sick With Coronavirus Disease (COVID-19) Will Experience Mild To Moderate Symptoms And Recover Without Special Treatments
+  </p>
+    </div>
+    
+    <div class="experience-circle">
+      <div>
+        <h1>12</h1>
+        <p>Years</p><p>of Experiences</p>
+      </div>
+    </div>
+  </section>
+  
+  <img class="image1" src="30ca605ded524ab28f8126093ec8b556.jpg" alt="" width="520px">
+  <img class="image2" src="04cf8a8bbe3d40c3833aad67d0e27649.jpg" alt="" width="520px">
+  
+  
+
+    <br>
+    <br>
+    <br>
+<h2>Our Timeline</h2>
+  <div class="timeline">
+    <div class="container left">
+      <div class="icon"><i class="fa-solid fa-syringe"></i></div>
+      <div class="content">
+        <h3>Get The Vaccine</h3>
+        <p>Donec Facilisis Urna Dui, A Dignissim Mauris Pretium A. Quisque Quis Libero Fermentum, Tempus Felis Eu, Consequat Nibh.</p>
+                <p class="date" style="margin-left: 290px;">2021-07-15 Thursday</p>
+    </div>
+    </div>
+    
+    <div class="container right">
+      <div class="icon"><i class="fa-solid fa-user-doctor"></i></div>
+      <div class="content">
+        <h3>Consulting Your Health</h3>
+        <p>You Are Fully Permitted To Use This Template For Your Commercial Or Personal Website. You Are Not Permitted To Redistribute...</p>
+                <p class="date" style="margin-left: 290px;">2021-07-31 Saturday</p>
+    </div>
+    </div>
+    
+    <div class="container left">
+      <div class="icon"><i class="fa-solid fa-user-nurse"></i></div>
+      <div class="content">
+        <h3>Certified Nurses</h3>
+        <p>Phasellus Eleifend, Urna Interdum Congue Viverra, Arcu Neque Ultrices Ligula, Id Pulvinar Nisi Nibh Et Lacus.</p>
+            <p class="date" style="margin-left: 290px;">2021-05-30 Sunday</p>  
+    </div>
+    </div>
+    
+    <div class="container right">
+      <div class="icon"><i class="fa-solid fa-hospital"></i></div>
+      <div class="content">
+        <h3>Covid-19 Hospitals</h3>
+        <p>Fusce Vestibulum Euismod Nulla Sed Ultrices. Praesent Rutrum Nulla Vel Sapien Euismod, Quis Tempus Dui Placerat.</p>
+                <p class="date" style="margin-left: 290px;">2021-05-28 Monday</p>
+    </div>
+    </div>
+    
+    <div class="container left">
+      <div class="icon"><i class="fa-solid fa-briefcase-medical"></i></div>
+      <div class="content">
+        <h3>Freelance Nursing</h3>
+        <p>If You Need A Working Contact Form That Submits Email To Your Inbox, Please Visit Our Contact Page For More Information.</p>
+                <p class="date" style="margin-left: 290px;">2021-05-18 Tuesday</p>
+    </div>
+    </div>
+  </div>
+   
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</div>
+
+<section class="testimonial-section">
+    <h2>Our Patients</h2>
+
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+      <div class="carousel-inner">
+
+        <!-- Testimonial 1 -->
+        <div class="carousel-item active">
+          <div class="testimonial" >
+            <div class="stars">★★★☆☆</div>
+            <h5>Best Advices</h5>
+            <p>Integer Posuere Erat A Ante Venenatis Dapibus Posuere Velit Aliquet.
+               Maecenas Faucibus Mollis Interdum. Donec Ullamcorper Nulla Non Metus Auctor Fringilla.
+              </p>
+            <div class="author">
+              <img src="bdf183d0c8954317b173c4038a66c76f.jpg" alt="user">
+              <div>
+                <strong>Rosey</strong><br>
+                Almost Recovered
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="carousel-item">
+          <div class="testimonial">
+            <div class="stars">★★★★☆</div>
+            <h5>Best Health Care</h5>
+            <p>Phasellus Ligula Ante, Tincidunt Sit Amet Eros Ut, Luctus Mattis Ligula.
+               Donec Vehicula Nulla Ut Metus.</p>
+            <div class="author">
+              <img src="17fa15d88444403eabdd0f179a6e7375.jpg" alt="user">
+              <div>
+                <strong>Marie</strong><br>
+                Patient
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="carousel-item">
+          <div class="testimonial">
+            <div class="stars">★★★★★</div>
+            <h5>Excellent Doctors</h5>
+            <p>Sed Posuere Consectetur Est At Lobortis. Integer Posuere Erat A Ante Venenatis Dapibus.</p>
+            <div class="author">
+              <img src="887b6ae6d71c40f8b6cc9b5070d7b0a7.jpg" alt="user">
+              <div>
+                <strong>John</strong><br>
+                Fully Recovered
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <script>
+document.addEventListener('DOMContentLoaded', function () {
+  const el = document.getElementById('testimonialCarousel');
+
+  // تشغيل الكاروسيل
+  const carousel = new bootstrap.Carousel(el, {
+    interval: 3000,   // خلّيها false لو عايزه يدوي فقط
+    wrap: true,       // يلف ويرجع لأول واحدة
+    pause: 'hover',   // يوقف عند مرور الماوس
+    touch: true
+  });
+
+  // خيارات إضافية: تحكم بالسهمين برمجياً (مع إن data-bs بتكفي)
+  const nextBtn = document.querySelector('[data-bs-target="#testimonialCarousel"][data-bs-slide="next"]');
+  const prevBtn = document.querySelector('[data-bs-target="#testimonialCarousel"][data-bs-slide="prev"]');
+  if (nextBtn) nextBtn.addEventListener('click', e => { e.preventDefault(); carousel.next(); });
+  if (prevBtn) prevBtn.addEventListener('click', e => { e.preventDefault(); carousel.prev(); });
+
+  // تحكم بالكيبورد (يمين/شمال)
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') carousel.next();
+    if (e.key === 'ArrowLeft')  carousel.prev();
+  });
+});
+</script>
+
+  </section>
+  </div>
+  <!-- The Start Of The Form -->
+   <br>
+   <br>  
+
+
+  <!-- The Start Of The Form -->
+   <br>
+   <br>
+
+
+
+
+
+
+      
+  <!-- Appointment Section -->
+  <section class="appointment">
+    <h2>Book an appointment</h2>
+    <form class="appointment-form">
+      <input type="text" placeholder="Full name">
+      <input type="email" placeholder="Email address">
+      <input type="text" placeholder="Phone: 123-456-7890">
+      <input type="text" placeholder="mm/dd/yyyy">
+      <textarea placeholder="Additional Message"></textarea>
+    </form>
+    <button>BOOK NOW</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div>
+        <h4>Opening Hours</h4>
+        <p>Sunday : Closed</p>
+        <p>Monday, Tuesday - Friday <br> 8:00 AM - 3:30 PM</p>
+        <p>Saturday <br> 10:30 AM - 5:30 PM</p>
+      </div>
+      <div>
+        <h4>Our Clinic</h4>
+        <p>hello@company.co</p>
+        <p>123 Digital Art Street, <br> San Diego, CA 92123</p>
+      </div>
+      <div>
+        <h4>Socials</h4>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      Copyright © Medic Care 2021 <br>
+      Design: TemplateMo
+    </div>
+  </footer>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
